@@ -1,4 +1,4 @@
-﻿#### FluidityFoodstaff ver1.6a for Minecraft 1.7.10 ####
+﻿#### FluidityFoodstaff ver1.6b for Minecraft 1.7.10 ####
 
 
 # 前提Ver&Mod
@@ -274,6 +274,10 @@
 
 
 # 更新履歴
+
+1.6b
+     ○EX
+       ・zh_CN.lang更新 (Ra1nb0w氏に感謝！)
 
 1.6a
 　　　　○仕様変更
